@@ -1,0 +1,43 @@
+# ============================================================
+# Tale Toons — Git Ignore
+# ============================================================
+
+# Dependencies
+node_modules/
+
+# Build output
+build/
+dist/
+
+# Environment files (contain secrets!)
+.env
+.env.local
+.env.production
+deploy/.env.production
+
+# Database files
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+
+# Python
+__pycache__/
+ai_service/venv/
+*.pyc
+*.pyo
+
+# Generated assets (large files, regenerated at runtime)
+assets/scenes/
+assets/videos/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
